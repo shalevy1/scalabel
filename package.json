@@ -122,7 +122,7 @@
         "socket.io": "^2.3.0",
         "source-map-loader": "^0.2.4",
         "sprintf-js": "^1.1.1",
-        "terser": "3.14.1",
+        "terser": "4.8.2",
         "three": "^0.110.0",
         "ts-jest": "^24.1.0",
         "ts-loader": "^6.2.1",
